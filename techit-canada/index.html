@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>TechIT Canada | Computer Repair & IT Support Toronto & Brampton</title>
+  <meta name="description" content="Fast, friendly computer repair and IT support in Toronto, Brampton, Mississauga & Niagara. Wi-Fi setup, virus removal, software installs and small business websites." />
+  <meta name="keywords" content="computer repair brampton, tech support toronto, wifi setup, virus removal, IT support, website design brampton" />
+
+  <!-- Social preview -->
+  <meta property="og:title" content="TechIT Canada | Friendly IT Support" />
+  <meta property="og:description" content="Fast, friendly IT support — computers, Wi-Fi, virus removal and small business websites." />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="./styles.css?v=3">
+
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="TechIT Canada Home">
+        <span class="brand-mark">TechIT</span>
+        <span class="brand-sub">Canada</span>
+      </a>
+
+      <nav class="menu" id="menu">
+        <a href="#services">Services</a>
+        <a href="#pricing">Website Pricing</a>
+        <a href="#how">How it works</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn small">Book / Request</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="top" class="hero">
+    <div class="container hero-grid">
+
+      <div>
+        <p class="pill">Fast • Friendly • Reliable</p>
+        <h1>Tech Support that actually feels easy.</h1>
+
+        <p class="lead">
+          TechIT Canada helps with computer issues, Wi-Fi setup, software installs,
+          and small business websites. Quick response. Clear pricing. No tech stress.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn" href="#contact">Book an appointment</a>
+          <a class="btn ghost" href="#services">See services</a>
+        </div>
+
+        <div class="trust">
+          <div class="trust-item">✅ Same-day support (when available)</div>
+          <div class="trust-item">✅ Remote or in-person</div>
+          <div class="trust-item">✅ Clear communication</div>
+        </div>
+
+        <div class="trust-badges" style="margin-top:14px">
+          <span class="badge"><i class="fa-solid fa-shield-halved"></i> Secure & Trusted</span>
+          <span class="badge"><i class="fa-solid fa-location-dot"></i> Local Canadian Service</span>
+          <span class="badge"><i class="fa-solid fa-star"></i> 5-Star Experience</span>
+        </div>
+      </div>
+
+      <div class="card hero-card">
+        <h3>Quick Request</h3>
+        <p class="muted">Tell us what you need and we’ll reply.</p>
+
+        <div class="form-success" id="successQuick" role="status" aria-live="polite"></div>
+
+        <form class="form" id="quickForm" novalidate>
+          <input type="hidden" name="service" value="Quick Request" />
+          <input type="hidden" name="time" value="" />
+
+          <label>
+            Your Name
+            <input type="text" name="name" placeholder="e.g., John" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" placeholder="e.g., john@email.com" required />
+          </label>
+
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="e.g., 647-000-0000" required />
+          </label>
+
+          <label>
+            What do you need help with?
+            <textarea name="details" rows="4" placeholder="Describe the issue..." required></textarea>
+          </label>
+
+          <button class="btn full" type="submit">Send Request</button>
+          <p class="tiny muted">We typically reply within 1–3 hours.</p>
+        </form>
+      </div>
+    </div>
+    </div>
+  </main>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section alt" id="why">
+    <div class="container">
+      <h2>Why choose TechIT Canada?</h2>
+      <p class="muted">Simple: you get fast support, honest pricing, and clear communication.</p>
+
+      <div class="grid">
+        <div class="service">
+          <h3><i class="fa-solid fa-bolt"></i> Fast Response</h3>
+          <p>We reply quickly and can often help the same day.</p>
+        </div>
+
+        <div class="service">
+          <h3><i class="fa-solid fa-receipt"></i> Clear Pricing</h3>
+          <p>No confusing tech talk. We explain the cost before we start.</p>
+        </div>
+
+        <div class="service">
+          <h3><i class="fa-solid fa-handshake"></i> Friendly Service</h3>
+          <p>Patient support — we make sure you understand everything.</p>
+        </div>
+
+        <div class="service">
+          <h3><i class="fa-solid fa-house-laptop"></i> Remote or On-site</h3>
+          <p>Remote help anywhere, or in-person help in our service areas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <h2>Services</h2>
+    <p class="muted">Simple, practical support for real problems.</p>
+
+    <h3 class="subhead">Home & Personal Tech</h3>
+    <div class="grid">
+      <div class="service">
+        <h3><i class="fa-solid fa-laptop"></i> Computer Fix & Tune-Up</h3>
+        <p>Slow laptop, errors, storage cleanup, performance boost.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-wifi"></i> Wi-Fi / Printer Setup</h3>
+        <p>Router setup, connectivity issues, printer installs & fixes.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-shield-halved"></i> Virus & Security Help</h3>
+        <p>Malware cleanup, safe browsing, security recommendations.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-download"></i> Software Install & Support</h3>
+        <p>Microsoft Office, email setup, backups, device syncing.</p>
+      </div>
+    </div>
+
+    <h3 class="subhead">Web & Business Setup</h3>
+    <div class="grid">
+      <div class="service">
+        <h3><i class="fa-solid fa-plug-circle-check"></i> Website Setup (Quick Launch)</h3>
+        <p>Get online fast using a ready-made template (WordPress/Wix/Squarespace).</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-code"></i> Website Building (Custom)</h3>
+        <p>Custom website design and build for businesses that want premium quality.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-location-dot"></i> Google Business Profile Setup</h3>
+        <p>Get found on Google Search & Maps with a clean, optimized business listing.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-calendar-check"></i> Online Booking & Contact Forms</h3>
+        <p>Let customers book appointments and send requests directly from your website.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-envelope"></i> Business Email Setup</h3>
+        <p>Professional email like info@yourbusiness.com with secure setup and support.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-bolt"></i> Lead Capture & Auto-Response Setup</h3>
+        <p>Automatic replies and follow-ups so you never miss a customer inquiry.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-building"></i> Small Business IT</h3>
+        <p>Ongoing support, basic networking, device management.</p>
+      </div>
+    </div>
+
+    <h3 class="subhead">Marketing Content</h3>
+    <div class="grid">
+      <div class="service">
+        <h3><i class="fa-solid fa-video"></i> Social Media Promo Video Creation</h3>
+        <p>Short, clean promo videos for Instagram/TikTok to help you attract customers.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-bullhorn"></i> Business Marketing Videos</h3>
+        <p>Professional videos for offers, services, events, and brand awareness.</p>
+      </div>
+
+      <div class="service">
+        <h3><i class="fa-solid fa-chart-line"></i> Social Media Setup & Optimization</h3>
+        <p>Profile cleanup, branding, and content setup to improve credibility and reach.</p>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- WEBSITE PRICING -->
+  <section id="pricing" class="section alt">
+    <div class="container">
+      <h2>Website Pricing</h2>
+      <p class="muted">Clear starting prices. Final quote depends on features and scope.</p>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Website Setup</h3>
+          <p class="price">from $120</p>
+          <ul>
+            <li>✔ Domain + hosting setup</li>
+            <li>✔ WordPress/Wix install</li>
+            <li>✔ Basic theme setup</li>
+            <li>✔ Contact form</li>
+          </ul>
+        </div>
+
+        <div class="price-card featured">
+          <h3>Business Website</h3>
+          <p class="price">from $450</p>
+          <ul>
+            <li>✔ 3–5 pages</li>
+            <li>✔ Mobile responsive</li>
+            <li>✔ Contact + WhatsApp button</li>
+            <li>✔ Basic SEO setup</li>
+          </ul>
+        </div>
+
+        <div class="price-card">
+          <h3>Professional Website</h3>
+          <p class="price">from $850</p>
+          <ul>
+            <li>✔ Custom design</li>
+            <li>✔ Booking / request flow</li>
+            <li>✔ Speed optimization</li>
+            <li>✔ Google integrations</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="tiny muted center-note">
+        Complex projects (e-commerce, custom features) are quoted after a short call.
+      </p>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="section alt">
+    <div class="container">
+      <h2>How it works</h2>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div>
+            <h3>Send a request</h3>
+            <p class="muted">Tell us the problem and your preferred time.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">2</div>
+          <div>
+            <h3>We reply fast</h3>
+            <p class="muted">We confirm the best option: remote or in-person.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">3</div>
+          <div>
+            <h3>Problem solved</h3>
+            <p class="muted">Clear updates, no confusion, clean results.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <h2>What Clients Say</h2>
+      <p class="muted">Real feedback from happy clients.</p>
+
+      <div class="grid testimonials">
+        <div class="card testimonial">
+          <div class="stars">★★★★★</div>
+          <p>Fast and professional. Fixed my laptop the same day.</p>
+          <strong>— Sarah, Welland</strong>
+        </div>
+
+        <div class="card testimonial">
+          <div class="stars">★★★★★</div>
+          <p>Very patient and helpful. Explained everything clearly.</p>
+          <strong>— James, Niagara Falls</strong>
+        </div>
+
+        <div class="card testimonial">
+          <div class="stars">★★★★★</div>
+          <p>Set up my Wi-Fi and printer quickly. Super smooth service.</p>
+          <strong>— Michael, Brampton</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section alt">
+    <div class="container">
+      <h2>FAQ</h2>
+      <p class="muted">Quick answers before you book.</p>
+
+      <div class="faq">
+        <details class="faq-item">
+          <summary>How fast can you help?</summary>
+          <p class="muted">Most issues are handled the same day (depending on availability).</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do you offer remote support?</summary>
+          <p class="muted">Yes. Many computer and software problems can be fixed remotely.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What areas do you serve?</summary>
+          <p class="muted">Toronto, Brampton, Mississauga, Vaughan, Etobicoke, and Niagara Region. Remote support is available anywhere.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What info should I provide?</summary>
+          <p class="muted">Your issue, device type, preferred time, and best contact method (email/phone/WhatsApp).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+
+      <div>
+        <h2>Book / Request Support</h2>
+        <p class="muted">Prefer WhatsApp or phone? Use any option below.</p>
+
+        <div class="contact-cards premium">
+          <div class="contact-card premium-card">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+              <div>
+                <h3>Email</h3>
+                <p class="muted"><a href="mailto:techitcanada@gmail.com">techitcanada@gmail.com</a></p>
+              </div>
+            </div>
+            <div class="cc-actions">
+              <a class="cc-btn" href="mailto:techitcanada@gmail.com">Send email</a>
+            </div>
+          </div>
+
+          <div class="contact-card premium-card">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+              <div>
+                <h3>Phone</h3>
+                <p class="muted"><a href="tel:16474702813">647-470-2813</a></p>
+              </div>
+            </div>
+            <div class="cc-actions">
+              <a class="cc-btn" href="tel:16474702813">Call now</a>
+            </div>
+          </div>
+
+          <div class="contact-card premium-card">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span>
+              <div>
+                <h3>WhatsApp</h3>
+                <p class="muted"><a href="https://wa.me/16474702813" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+              </div>
+            </div>
+            <div class="cc-actions">
+              <a class="cc-btn" href="https://wa.me/16474702813" target="_blank" rel="noopener">Message</a>
+            </div>
+          </div>
+
+          <div class="contact-card premium-card">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true"><i class="fa-brands fa-instagram"></i></span>
+              <div>
+                <h3>Instagram</h3>
+                <p class="muted"><a href="https://www.instagram.com/techitcanada?utm_source=qr" target="_blank" rel="noopener">@techitcanada</a></p>
+              </div>
+            </div>
+            <div class="cc-actions">
+              <a class="cc-btn" href="https://instagram.com/techitcanada" target="_blank" rel="noopener">View profile</a>
+            </div>
+          </div>
+
+          <div class="contact-card premium-card">
+            <div class="cc-top">
+              <span class="cc-icon" aria-hidden="true"><i class="fa-brands fa-facebook-f"></i></span>
+              <div>
+                <h3>Facebook</h3>
+                <p class="muted"><a href="https://facebook.com/techitcanada" target="_blank" rel="noopener">TechIT Canada</a></p>
+              </div>
+            </div>
+            <div class="cc-actions">
+              <a class="cc-btn" href="https://facebook.com/techitcanada" target="_blank" rel="noopener">Open page</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: QUOTE FORM -->
+      <div class="card">
+        <h3>Get a quote</h3>
+        <p class="muted">We’ll respond with next steps.</p>
+
+        <div class="form-success" id="successQuote" role="status" aria-live="polite"></div>
+
+        <form class="form" id="quoteForm" novalidate>
+          <label>
+            Service
+            <select name="service" required>
+              <option value="">Choose one…</option>
+          
+              <!-- Home & Personal Tech -->
+              <option>Computer Repair & Troubleshooting</option>
+              <option>Wi-Fi & Internet Setup</option>
+              <option>Virus & Malware Removal</option>
+              <option>Software Installation & Setup</option>
+          
+              <!-- Website & Digital Presence -->
+              <option>Website Setup (Quick Launch)</option>
+              <option>Custom Website Design</option>
+              <option>Google Business Profile Setup</option>
+              <option>Online Booking & Contact Forms</option>
+          
+              <!-- Business Technology -->
+              <option>Small Business IT Support</option>
+              <option>Business Email Setup</option>
+              <option>Lead Capture & Auto-Response Setup</option>
+          
+              <!-- Marketing & Growth Services -->
+              <option>Social Media Promo Video Creation</option>
+              <option>Business Marketing Videos</option>
+              <option>Social Media Setup & Optimization</option>
+          
+            </select>
+          </label>
+
+          <label>
+            Preferred time
+            <input type="text" name="time" placeholder="e.g., Saturday 2pm" required />
+          </label>
+
+          <label>
+            Your Name
+            <input type="text" name="name" placeholder="e.g., John" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" placeholder="e.g., you@email.com" required />
+          </label>
+
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="e.g., 647-000-0000" required />
+          </label>
+
+          <label>
+            Details
+            <textarea name="details" rows="4" placeholder="Give a short description..." required></textarea>
+          </label>
+
+          <button class="btn full" type="submit">Send</button>
+          <p class="tiny muted">We typically reply within 1–3 hours.</p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- AREAS -->
+  <section class="section alt">
+    <div class="container">
+      <h2>Areas We Serve</h2>
+
+      <ul class="area-list">
+        <li class="area-pill"><span class="dot"></span> Toronto</li>
+        <li class="area-pill"><span class="dot"></span> Brampton</li>
+        <li class="area-pill"><span class="dot"></span> Mississauga</li>
+        <li class="area-pill"><span class="dot"></span> Vaughan</li>
+        <li class="area-pill"><span class="dot"></span> Etobicoke</li>
+        <li class="area-pill"><span class="dot"></span> Niagara Region</li>
+        <li class="area-pill"><span class="dot"></span> Remote Support (Anywhere)</li>
+      </ul>
+
+      <div class="map-wrap">
+        <iframe
+          title="Service Area Map"
+          src="https://www.google.com/maps?q=Brampton,Ontario&output=embed"
+          width="100%"
+          height="320"
+          style="border:0;"
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOATING WHATSAPP -->
+  <a class="float-whatsapp" href="https://wa.me/16474702813" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> TechIT Canada. All rights reserved.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Hamburger Menu
+    const hamburger = document.getElementById("hamburger");
+    const menu = document.getElementById("menu");
+
+    hamburger.addEventListener("click", () => {
+      const isOpen = menu.classList.toggle("active");
+      hamburger.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+
+    menu.querySelectorAll("a").forEach(a => {
+      a.addEventListener("click", () => {
+        menu.classList.remove("active");
+        hamburger.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // ===== EMAILJS CONFIG =====
+    const EMAILJS_PUBLIC_KEY = "PfdZiNY4LvHYjprt9";
+    const EMAILJS_SERVICE_ID = "service_t2j6iqo"; // <-- PUT YOUR REAL SERVICE ID HERE (EmailJS dashboard)
+    const TEMPLATE_OWNER_ID  = "template_cjauh4k";
+    const TEMPLATE_CLIENT_ID = "template_xcs7l3n";
+
+    // Init EmailJS
+    emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+
+    function showMsg(msgEl, text, ok = true) {
+      msgEl.textContent = text;
+      msgEl.classList.add("show", ok ? "ok" : "bad");
+      setTimeout(() => msgEl.classList.remove("show", "ok", "bad"), 8000);
+    }
+
+    function validateForm(form) {
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return false;
+      }
+      return true;
+    }
+
+    function getVal(form, name) {
+      const el = form.querySelector(`[name="${name}"]`);
+      return el ? el.value.trim() : "";
+    }
+
+    function wireForm(formId, msgId, defaults) {
+      const form = document.getElementById(formId);
+      const msg = document.getElementById(msgId);
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        if (!validateForm(form)) return;
+
+        const btn = form.querySelector('button[type="submit"]');
+        const oldText = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = "Sending...";
+
+        try {
+          const name = getVal(form, "name");
+          const email = getVal(form, "email");
+          const phone = getVal(form, "phone");
+          const details = getVal(form, "details");
+
+          const service = defaults?.service ?? (getVal(form, "service") || "Request");
+          const time = defaults?.time ?? (getVal(form, "time") || "");
+
+          const templateParams = { name, email, phone, details, service, time };
+
+          await emailjs.send(EMAILJS_SERVICE_ID, TEMPLATE_OWNER_ID, templateParams);
+          await emailjs.send(EMAILJS_SERVICE_ID, TEMPLATE_CLIENT_ID, templateParams);
+
+          showMsg(msg, "✅ Message sent! We’ll contact you shortly.", true);
+          form.reset();
+
+          // Optional redirect page:
+          window.location.href = "success.html";
+
+        } catch (err) {
+          console.error("EmailJS error:", err);
+          const extra = err?.text || err?.message || "Unknown error";
+          showMsg(msg, "❌ Send failed: " + extra + " (Try WhatsApp).", false);
+        } finally {
+          btn.disabled = false;
+          btn.textContent = oldText;
+        }
+      });
+    }
+
+    wireForm("quickForm", "successQuick", { service: "Quick Request", time: "" });
+    wireForm("quoteForm", "successQuote", null);
+  </script>
+
+</body>
+</html>
